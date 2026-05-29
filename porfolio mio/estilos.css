@@ -1,0 +1,157 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Asia María Mata García</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">PORTFOLIO</h1>
+
+            <ul class="menu">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-texto">
+            <h2>Hola, soy</h2>
+            <h1>Asia María Mata García</h1>
+
+            <p>
+                Diseñadora y desarrolladora web apasionada por el diseño
+                visual, la creatividad y las experiencias digitales.
+            </p>
+
+            <button>Ver proyectos</button>
+        </div>
+
+        <div class="hero-imagen">
+            <!-- CAMBIA ESTA FOTO -->
+            <img src="https://picsum.photos/400"
+            alt="Foto perfil">
+        </div>
+
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="card">
+        <h2><i class="fa-solid fa-user"></i> Sobre mí</h2>
+
+        <p>
+            Soy estudiante interesada en el diseño gráfico,
+            programación web y creación de proyectos visuales modernos.
+        </p>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="card">
+
+        <h2><i class="fa-solid fa-star"></i> Habilidades</h2>
+
+        <div class="skills">
+
+            <div class="skill-box">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Illustrator</h3>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Photoshop</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="card">
+
+        <h2><i class="fa-solid fa-folder-open"></i> Proyectos</h2>
+
+        <div class="proyectos-grid">
+
+            <div class="proyecto">
+                <img src="https://picsum.photos/300/200?1">
+                <h3>Proyecto 1</h3>
+                <p>Descripción breve del proyecto.</p>
+            </div>
+
+            <div class="proyecto">
+                <img src="https://picsum.photos/300/200?2">
+                <h3>Proyecto 2</h3>
+                <p>Descripción breve del proyecto.</p>
+            </div>
+
+            <div class="proyecto">
+                <img src="https://picsum.photos/300/200?3">
+                <h3>Proyecto 3</h3>
+                <p>Descripción breve del proyecto.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <footer id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            <i class="fa-solid fa-envelope"></i>
+            asiamatagarcia@gmail.com
+        </p>
+
+        <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Jabugo / Sevilla
+        </p>
+
+        <p>
+            <i class="fa-solid fa-phone"></i>
+            640 37 13 86
+        </p>
+
+        <p class="copy">
+            © 2026 Mi Portfolio
+        </p>
+
+    </footer>
+
+</body>
+</html>
+```

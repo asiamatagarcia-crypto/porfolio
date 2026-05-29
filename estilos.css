@@ -1,0 +1,370 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+
+    background:#fff6f7;
+    color:#222;
+    overflow-x:hidden;
+
+}
+
+/* DECORACIÓN */
+
+.blur{
+
+    position:fixed;
+    border-radius:50%;
+    filter:blur(100px);
+    z-index:-1;
+
+}
+
+.blur1{
+
+    width:300px;
+    height:300px;
+    background:#ff9bc8;
+    top:-50px;
+    left:-50px;
+
+}
+
+.blur2{
+
+    width:250px;
+    height:250px;
+    background:#c9b0ff;
+    bottom:-50px;
+    right:-50px;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+    flex-wrap:wrap;
+
+}
+
+.logo{
+
+    font-family:'Impact', sans-serif;
+    font-size:3rem;
+    letter-spacing:3px;
+    color:#ff4d94;
+
+}
+
+.menu{
+
+    display:flex;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+    color:#333;
+    font-family:'Aquawax Black', sans-serif;
+    transition:0.3s;
+
+}
+
+.menu a:hover{
+
+    color:#ff4d94;
+
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:40px 8%;
+    flex-wrap:wrap;
+
+}
+
+.hero-texto{
+
+    flex:1;
+    min-width:300px;
+
+}
+
+.mini{
+
+    color:#ff4d94;
+    font-family:'Aquawax Black', sans-serif;
+    margin-bottom:20px;
+
+}
+
+.hero-texto h1{
+
+    font-family:'Impact', sans-serif;
+    font-size:7rem;
+    line-height:0.9;
+    color:#ff4d94;
+
+}
+
+.hero-texto h2{
+
+    font-family:'Aquawax Black', sans-serif;
+    font-size:2rem;
+    margin-top:15px;
+
+}
+
+.descripcion{
+
+    margin:30px 0;
+    max-width:500px;
+    line-height:1.7;
+    font-size:1.1rem;
+
+}
+
+.btn{
+
+    padding:16px 35px;
+    border:none;
+    border-radius:40px;
+    background:#ff4d94;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+    font-family:'Aquawax Black', sans-serif;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+    background:#ff2f81;
+
+}
+
+/* FOTO */
+
+.hero-img img{
+
+    width:380px;
+    height:500px;
+    object-fit:cover;
+    border-radius:35px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+
+}
+
+/* CARDS */
+
+.card{
+
+    margin:50px 8%;
+    padding:50px;
+    background:white;
+    border-radius:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+}
+
+.card h2{
+
+    margin-bottom:30px;
+    color:#ff4d94;
+    font-family:'Aquawax Black', sans-serif;
+
+}
+
+/* SKILLS */
+
+.skills{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+
+}
+
+.skill{
+
+    background:#fff0f7;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    transition:0.3s;
+
+}
+
+.skill:hover{
+
+    transform:translateY(-7px);
+
+}
+
+.skill i{
+
+    font-size:2.5rem;
+    color:#ff4d94;
+    margin-bottom:15px;
+
+}
+
+.skill p{
+
+    font-family:'Aquawax Black', sans-serif;
+
+}
+
+/* PROYECTOS */
+
+.proyectos{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+}
+
+.proyecto{
+
+    background:white;
+    overflow:hidden;
+    border-radius:25px;
+    transition:0.3s;
+
+}
+
+.proyecto:hover{
+
+    transform:scale(1.03);
+
+}
+
+.proyecto img{
+
+    width:100%;
+    height:260px;
+    object-fit:cover;
+
+}
+
+.texto{
+
+    padding:20px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    margin-top:80px;
+    padding:60px 8%;
+    background:#ffcce1;
+    text-align:center;
+
+}
+
+footer h2{
+
+    margin-bottom:25px;
+    font-family:'Impact', sans-serif;
+    font-size:3rem;
+    color:#ff4d94;
+
+}
+
+footer p{
+
+    margin:10px 0;
+
+}
+
+.redes{
+
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    font-size:2rem;
+
+}
+
+.redes i{
+
+    transition:0.3s;
+    cursor:pointer;
+
+}
+
+.redes i:hover{
+
+    color:white;
+    transform:scale(1.2);
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .hero-texto h1{
+
+        font-size:5rem;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero-texto h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .hero-img img{
+
+        width:280px;
+        height:380px;
+
+    }
+
+    .card{
+
+        padding:30px;
+
+    }
+
+}
